@@ -3,157 +3,587 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mateo Núñez | Portfolio</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Portfolio of Mateo Daniel Núñez, Web Developer focused on WordPress, Elementor, responsive design and website maintenance."
+    >
+
+    <title>Mateo Núñez | Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <nav class="navbar">
-        <a href="#home" class="logo">Mateo.dev</a>
+    <!-- Navigation -->
 
-        <div class="nav-links">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            Mateo<span>.dev</span>
+        </a>
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
+
         </div>
+
     </nav>
 
-   <header id="home" class="hero-section">
 
-    <div class="hero-content">
+    <!-- Hero -->
 
-        <div class="hero-text">
+    <header id="home" class="hero-section">
 
-            <span class="hero-greeting">Hi, I'm</span>
+        <div class="hero-content">
 
-            <h1>Mateo Daniel Núñez</h1>
+            <div class="hero-text">
 
-            <h2>
-                Web Developer
-                <span>• WordPress • Python</span>
-            </h2>
+                <p class="eyebrow">
+                    Available for freelance projects
+                </p>
 
-            <p>
-                I build modern, responsive websites and help businesses
-                improve their online presence with clean design,
-                WordPress customization and reliable web solutions.
-            </p>
+                <h1>
+                    Hi, I'm
+                    <span>Mateo Núñez</span>
+                </h1>
 
-            <div class="hero-buttons">
+                <h2>
+                    Web Developer • WordPress • Elementor
+                </h2>
 
-                <a href="#contact" class="button">
-                    Hire Me
-                </a>
+                <p class="hero-description">
+                    I build and improve modern, responsive websites for
+                    businesses. I work with WordPress, Elementor, custom CSS,
+                    content organization and website maintenance.
+                </p>
 
-                <a href="#projects" class="button secondary-button">
-                    View Projects
-                </a>
+                <div class="hero-buttons">
+
+                    <a href="#contact" class="primary-button">
+                        Hire Me
+                    </a>
+
+                    <a href="#projects" class="secondary-button">
+                        View Projects
+                    </a>
+
+                </div>
+
+                <div class="hero-links">
+
+                    <a
+                        href="https://github.com/mateonunezdev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                    </a>
+
+                    <a
+                        href="https://www.upwork.com/freelancers/~012ece582f1c0ea18b?mp_source=share"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Upwork
+                    </a>
+
+                    <a href="mailto:mateodanielringo@gmail.com">
+                        Email
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-photo">
+
+                <div class="photo-background"></div>
+
+                <img
+                    src="profile.jpg"
+                    alt="Mateo Daniel Núñez"
+                >
 
             </div>
 
         </div>
 
-        <div class="hero-photo">
+    </header>
 
-            <img
-                 src="profile.jpg"
-                 alt="Mateo Daniel Núñez"
-            >
-
-        </div>
-
-    </div>
-
-</header>
 
     <main>
 
-        <section id="about" class="about">
+        <!-- About -->
 
-            <h2>About Me</h2>
+        <section id="about" class="section-container">
 
-            <p>
-                I'm an aspiring Software Developer from Ecuador.
-                I'm currently learning Python, HTML, CSS and JavaScript
-                while building real-world projects.
-                My goal is to become a professional Software Engineer
-                and work with clients around the world.
-            </p>
+            <div class="section-heading">
 
-        </section>
+                <p class="section-label">
+                    About me
+                </p>
 
-        <section id="skills" class="skills">
+                <h2>
+                    Building useful and professional websites
+                </h2>
 
-            <h2>Skills</h2>
+            </div>
 
-            <div class="cards">
+            <div class="about-card">
 
-                <div class="card">
-                    <h3>🐍 Python</h3>
-                    <p>Learning Python fundamentals and automation.</p>
+                <div class="about-text">
+
+                    <p>
+                        I'm a software development student from Ecuador with
+                        practical experience maintaining and improving real
+                        WordPress websites.
+                    </p>
+
+                    <p>
+                        I have worked with Elementor, custom CSS, course and
+                        section organization, content management and branding
+                        adjustments. I focus on delivering clean, organized and
+                        responsive results.
+                    </p>
+
+                    <p>
+                        I'm currently strengthening my skills in HTML, CSS,
+                        JavaScript, Python, Git and GitHub while building
+                        real-world projects.
+                    </p>
+
                 </div>
 
-                <div class="card">
-                    <h3>🌐 HTML</h3>
-                    <p>Building clean and structured web pages.</p>
-                </div>
+                <div class="about-details">
 
-                <div class="card">
-                    <h3>🎨 CSS</h3>
-                    <p>Creating modern and responsive interfaces.</p>
-                </div>
+                    <div class="detail-item">
+                        <span>Location</span>
+                        <strong>Ecuador</strong>
+                    </div>
 
-                <div class="card">
-                    <h3>⚡ JavaScript</h3>
-                    <p>Adding interaction and functionality to websites.</p>
+                    <div class="detail-item">
+                        <span>Specialty</span>
+                        <strong>Web Development</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Current focus</span>
+                        <strong>WordPress & Front-End</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Availability</span>
+                        <strong>Freelance Projects</strong>
+                    </div>
+
                 </div>
 
             </div>
 
         </section>
 
-        <section id="projects" class="projects">
 
-            <h2>Projects</h2>
+        <!-- Services -->
 
-            <div class="project-grid">
+        <section class="section-container">
+
+            <div class="section-heading centered">
+
+                <p class="section-label">
+                    Services
+                </p>
+
+                <h2>
+                    How I can help
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+
+                    <div class="service-icon">
+                        🌐
+                    </div>
+
+                    <h3>
+                        Website Development
+                    </h3>
+
+                    <p>
+                        Responsive landing pages and business websites built
+                        with clean HTML, CSS and modern layouts.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">
+                        🟦
+                    </div>
+
+                    <h3>
+                        WordPress & Elementor
+                    </h3>
+
+                    <p>
+                        Page editing, Elementor customization, content
+                        organization and visual improvements.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">
+                        🛠️
+                    </div>
+
+                    <h3>
+                        Website Maintenance
+                    </h3>
+
+                    <p>
+                        Content updates, CSS fixes, logo adjustments, responsive
+                        corrections and website organization.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills -->
+
+        <section id="skills" class="section-container">
+
+            <div class="section-heading centered">
+
+                <p class="section-label">
+                    My toolkit
+                </p>
+
+                <h2>
+                    Skills and technologies
+                </h2>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <span class="skill-icon">🌐</span>
+                    <h3>HTML</h3>
+                    <p>Semantic and organized page structure.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🎨</span>
+                    <h3>CSS</h3>
+                    <p>Responsive design and custom styling.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Basic interactions and website functionality.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🟦</span>
+                    <h3>WordPress</h3>
+                    <p>Website maintenance and content management.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🧩</span>
+                    <h3>Elementor</h3>
+                    <p>Page editing and visual customization.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🐍</span>
+                    <h3>Python</h3>
+                    <p>Programming fundamentals and automation.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🔧</span>
+                    <h3>Git</h3>
+                    <p>Version control and project history.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon">🐙</span>
+                    <h3>GitHub</h3>
+                    <p>Repositories and website deployment.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Experience -->
+
+        <section id="experience" class="section-container">
+
+            <div class="section-heading centered">
+
+                <p class="section-label">
+                    Real client work
+                </p>
+
+                <h2>
+                    Experience
+                </h2>
+
+            </div>
+
+            <article class="experience-card">
+
+                <div class="experience-year">
+                    2026
+                </div>
+
+                <div class="experience-content">
+
+                    <p class="experience-type">
+                        Freelance Client Project
+                    </p>
+
+                    <h3>
+                        WordPress Website Maintenance & Content Management
+                    </h3>
+
+                    <h4>
+                        Sherydan Group
+                    </h4>
+
+                    <p>
+                        Maintained and improved the Sherydan Group website using
+                        WordPress and Elementor. Organized courses, sections and
+                        website content, adjusted logo sizes and visual elements
+                        with custom CSS, and improved the overall structure and
+                        presentation of the site.
+                    </p>
+
+                    <div class="tag-list">
+
+                        <span>WordPress</span>
+                        <span>Elementor</span>
+                        <span>CSS</span>
+                        <span>Content Management</span>
+                        <span>Website Maintenance</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- Projects -->
+
+        <section id="projects" class="section-container">
+
+            <div class="section-heading centered">
+
+                <p class="section-label">
+                    Selected work
+                </p>
+
+                <h2>
+                    Featured Projects
+                </h2>
+
+            </div>
+
+            <div class="projects-grid">
 
                 <article class="project-card">
 
-                    <div class="project-image">
-                        Portfolio Website
+                    <div class="project-cover portfolio-cover">
+
+                        <span>
+                            Mateo.dev
+                        </span>
+
                     </div>
 
                     <div class="project-content">
 
-                        <h3>Personal Portfolio</h3>
-
-                        <p>
-                            A responsive personal portfolio created with
-                            HTML, CSS and JavaScript.
+                        <p class="project-type">
+                            Front-End Development
                         </p>
 
-                        <div class="project-tags">
+                        <h3>
+                            Professional Portfolio
+                        </h3>
+
+                        <p>
+                            A responsive portfolio created to present my skills,
+                            experience, services and professional contact
+                            information.
+                        </p>
+
+                        <div class="tag-list">
+
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
+                            <span>GitHub Pages</span>
+
                         </div>
 
-                        <div class="project-links">
-                            <a href="#" class="project-button">
+                        <div class="project-buttons">
+
+                            <a
+                                href="https://mateonunezdev.github.io/mateo-portfolio/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 Live Demo
                             </a>
 
-                            <a href="#" class="project-button secondary">
+                            <a
+                                href="https://github.com/mateonunezdev/mateo-portfolio"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="outline-link"
+                            >
                                 GitHub
                             </a>
+
                         </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-cover wordpress-cover">
+
+                        <span>
+                            Sherydan Group
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-type">
+                            Client Website Maintenance
+                        </p>
+
+                        <h3>
+                            Sherydan Group Website
+                        </h3>
+
+                        <p>
+                            WordPress and Elementor maintenance involving course
+                            organization, section management, logo resizing with
+                            custom CSS and visual improvements.
+                        </p>
+
+                        <div class="tag-list">
+
+                            <span>WordPress</span>
+                            <span>Elementor</span>
+                            <span>CSS</span>
+                            <span>Maintenance</span>
+
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="#contact">
+                                Request Details
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-cover upcoming-cover">
+
+                        <span>
+                            Coming Soon
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-type">
+                            In Development
+                        </p>
+
+                        <h3>
+                            Business Landing Page
+                        </h3>
+
+                        <p>
+                            A modern and responsive landing page for a business,
+                            service or personal brand.
+                        </p>
+
+                        <div class="tag-list">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+                        <span class="status">
+                            Project in development
+                        </span>
 
                     </div>
 
@@ -163,31 +593,45 @@
 
         </section>
 
-        <section id="contact" class="contact">
 
-            <h2>Contact Me</h2>
+        <!-- Contact -->
 
-            <p>
-                I'm available for web development projects and collaborations.
+        <section id="contact" class="contact-section">
+
+            <p class="section-label">
+                Let's work together
             </p>
 
-            <div class="contact-links">
+            <h2>
+                Need help with your website?
+            </h2>
 
-               <a href="mailto:mateodanielringo@gmail.com">
-                 Email
-               </a>
+            <p>
+                I'm available for website maintenance, WordPress and Elementor
+                customization, responsive design and front-end development.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="mailto:mateodanielringo@gmail.com">
+                    Email Me
+                </a>
+
+                <a
+                    href="https://www.upwork.com/freelancers/~012ece582f1c0ea18b?mp_source=share"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Hire Me on Upwork
+                </a>
+
                 <a
                     href="https://github.com/mateonunezdev"
                     target="_blank"
                     rel="noopener noreferrer"
+                    class="outline-contact"
                 >
                     GitHub
-                </a>
-
-                <a href="https://www.upwork.com/freelancers/~012ece582f1c0ea18b?mp_source=share"
-                target="_blank"
-                rel="noopener noreferrer">
-                Upwork
                 </a>
 
             </div>
@@ -196,12 +640,24 @@
 
     </main>
 
+
     <footer>
+
         <p>
-            © 2026 Mateo Daniel Núñez.
-            Built with HTML, CSS and JavaScript.
+            © 2026 Mateo Daniel Núñez. Designed and developed by Mateo.
         </p>
+
     </footer>
+
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        type="button"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
 
     <script src="script.js"></script>
 
